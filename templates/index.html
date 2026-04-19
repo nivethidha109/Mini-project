@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phishing Detector</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Rajdhani', sans-serif;
+            background: #0a0e27;
+            min-height: 100vh;
+            color: white;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        .header h1 {
+            font-size: 3em;
+            background: linear-gradient(135deg, #58a6ff, #7877c6, #ff5252);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin: 20px 0;
+        }
+        .upload-zone {
+            background: rgba(255, 255, 255, 0.05);
+            border: 2px dashed #58a6ff;
+            border-radius: 20px;
+            padding: 80px 40px;
+            text-align: center;
+            cursor: pointer;
+            margin-bottom: 30px;
+        }
+        .upload-zone:hover {
+            border-color: #7877c6;
+            background: rgba(88, 166, 255, 0.1);
+        }
+        .upload-text {
+            font-size: 1.5em;
+            color: #58a6ff;
+            margin-bottom: 10px;
+        }
+        .analyze-btn {
+            background: linear-gradient(135deg, #58a6ff, #7877c6);
+            color: white;
+            border: none;
+            padding: 20px 60px;
+            font-size: 1.3em;
+            border-radius: 50px;
+            cursor: pointer;
+            display: none;
+            margin: 20px auto;
+        }
+        .analyze-btn:hover {
+            transform: translateY(-3px);
+        }
+        .loading {
+            display: none;
+            text-align: center;
+            padding: 60px;
+        }
+        .spinner {
+            border: 4px solid #333;
+            border-top: 4px solid #58a6ff;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            animation: spin 1s linear infinite;
+            margin: 0 auto 20px;
+        }
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        .results {
+            display: none;
+            margin-top: 50px;
+        }
+        .verdict-card {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            padding: 40px;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .verdict-icon {
+            font-size: 80px;
+            margin-bottom: 20px;
+        }
+        .verdict-text {
+            font-size: 2em;
+            margin-bottom: 20px;
+        }
+        .details {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 15px;
+            padding: 30px;
+        }
+        .detail-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 15px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .detail-label {
+            color: #a0aec0;
+        }
+        .detail-value {
+            color: #58a6ff;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div style="font-size: 80px;">🛡️</div>
+            <h1>CYBER DEFENSE</h1>
+            <p style="color: #a0aec0;">AI-Powered Phishing Detection System</p>
+        </div>
+
+        <div class="upload-zone" id="uploadZone">
+            <div style="font-size: 70px;">📡</div>
+            <div class="upload-text">Upload Screenshot</div>
+            <p style="color: #a0aec0;">Click or drag & drop • PNG, JPG, JPEG</p>
+            <input type="file" id="fileInput" style="display: none;" accept="image/*">
+        </div>
+
+        <button class="analyze-btn" id="analyzeBtn">⚡ Execute Analysis ⚡</button>
+
+        <div class="loading" id="loading">
+            <div class="spinner"></div>
+            <div style="color: #58a6ff; font-size: 1.2em;">ANALYZING...</div>
+        </div>
+
+        <div class="results" id="results">
+            <div class="verdict-card" id="verdictCard">
+                <div class="verdict-icon" id="verdictIcon"></div>
+                <div class="verdict-text" id="verdictText"></div>
+                <div style="color: #58a6ff; font-size: 1.2em;">
+                    Confidence: <span id="confidence"></span>
+                </div>
+            </div>
+
+            <div class="details">
+                <h3 style="margin-bottom: 20px; color: #58a6ff;">📊 Analysis Details</h3>
+                <div class="detail-row">
+                    <span class="detail-label">Phishing Probability</span>
+                    <span class="detail-value" id="phishingProb">-</span>
+                </div>
+                <div class="detail-row">
+                    <span class="detail-label">Legitimate Probability</span>
+                    <span class="detail-value" id="legitimateProb">-</span>
+                </div>
+                <div class="detail-row">
+                    <span class="detail-label">Risk Score</span>
+                    <span class="detail-value" id="riskScore">-</span>
+                </div>
+                <div class="detail-row" style="border: none;">
+                    <span class="detail-label">Risk Level</span>
+                    <span class="detail-value" id="riskLevel">-</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const uploadZone = document.getElementById('uploadZone');
+        const fileInput = document.getElementById('fileInput');
+        const analyzeBtn = document.getElementById('analyzeBtn');
+        const loading = document.getElementById('loading');
+        const results = document.getElementById('results');
+
+        let selectedFile = null;
+
+        uploadZone.addEventListener('click', () => fileInput.click());
+
+        fileInput.addEventListener('change', (e) => {
+            if (e.target.files.length > 0) {
+                selectedFile = e.target.files[0];
+                uploadZone.querySelector('.upload-text').textContent = 'File Loaded: ' + selectedFile.name;
+                analyzeBtn.style.display = 'block';
+            }
+        });
+
+        analyzeBtn.addEventListener('click', async () => {
+            if (!selectedFile) return;
+
+            analyzeBtn.style.display = 'none';
+            loading.style.display = 'block';
+            results.style.display = 'none';
+
+            const formData = new FormData();
+            formData.append('screenshot', selectedFile);
+
+            try {
+                const response = await fetch('/analyze', {
+                    method: 'POST',
+                    body: formData
+                });
+
+                const result = await response.json();
+
+                if (result.error) {
+                    alert('Error: ' + result.error);
+                    analyzeBtn.style.display = 'block';
+                    return;
+                }
+
+                displayResults(result);
+
+            } catch (error) {
+                alert('Error: ' + error.message);
+                analyzeBtn.style.display = 'block';
+            } finally {
+                loading.style.display = 'none';
+            }
+        });
+
+        function displayResults(result) {
+            const verdictCard = document.getElementById('verdictCard');
+            const verdictIcon = document.getElementById('verdictIcon');
+            const verdictText = document.getElementById('verdictText');
+
+            if (result.is_phishing) {
+                verdictIcon.textContent = '⚠️';
+                verdictText.textContent = 'THREAT DETECTED';
+                verdictText.style.color = '#ff5252';
+            } else {
+                verdictIcon.textContent = '✅';
+                verdictText.textContent = 'SECURE';
+                verdictText.style.color = '#00ff88';
+            }
+
+            document.getElementById('confidence').textContent = result.confidence + '%';
+            document.getElementById('phishingProb').textContent = result.phishing_probability + '%';
+            document.getElementById('legitimateProb').textContent = result.legitimate_probability + '%';
+            document.getElementById('riskScore').textContent = result.risk_score + '/100';
+            document.getElementById('riskLevel').textContent = result.risk_level;
+
+            results.style.display = 'block';
+            results.scrollIntoView({ behavior: 'smooth' });
+        }
+    </script>
+</body>
+</html>

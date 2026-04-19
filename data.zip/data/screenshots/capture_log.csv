@@ -1,0 +1,566 @@
+url,label,screenshot,status,error
+https://wallet-extensn-coinbase.typedream.app/,phishing,data/screenshots/phishing/0b3e57a3c994e1cbe068b907670785f4.png,success,
+https://nekopoi-beta.infowebkuu.xyz/verify.php,phishing,,failed,"Message: unknown error: net::ERR_NAME_NOT_RESOLVED
+  (Session info: chrome=141.0.7390.55)
+Stacktrace:
+	GetHandleVerifier [0x0x7efea3+66515]
+	GetHandleVerifier [0x0x7efee4+66580]
+	(No symbol) [0x0x5ddc48]
+	(No symbol) [0x0x5db147]
+	(No symbol) [0x0x5ce422]
+	(No symbol) [0x0x5cfe1e]
+	(No symbol) [0x0x5ce930]
+	(No symbol) [0x0x5ce1e4]
+	(No symbol) [0x0x5cdeef]
+	(No symbol) [0x0x5cbe60]
+	(No symbol) [0x0x5cc7fb]
+	(No symbol) [0x0x5e17ce]
+	(No symbol) [0x0x66d7f7]
+	(No symbol) [0x0x64b1cc]
+	(No symbol) [0x0x66cba7]
+	(No symbol) [0x0x64afc6]
+	(No symbol) [0x0x61c2ca]
+	(No symbol) [0x0x61d154]
+	GetHandleVerifier [0x0xa473d3+2521347]
+	GetHandleVerifier [0x0xa42353+2500739]
+	GetHandleVerifier [0x0x817cf4+229924]
+	GetHandleVerifier [0x0x808258+165768]
+	GetHandleVerifier [0x0x80ed0d+193085]
+	GetHandleVerifier [0x0x7f81b8+100072]
+	GetHandleVerifier [0x0x7f8350+100480]
+	GetHandleVerifier [0x0x7e260a+11066]
+	BaseThreadInitThunk [0x0x76d85d49+25]
+	RtlInitializeExceptionChain [0x0x77c5d6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x77c5d661+561]
+"
+https://bdopersonal.devices-delete.workers.dev/bdo-form/,phishing,data/screenshots/phishing/f1c15525e48f69bbd0a1782a272e93b4.png,success,
+https://son-basvurular2026.myvnc.com/,phishing,,failed,"Message: timeout: Timed out receiving message from renderer: 30.000
+  (Session info: chrome=141.0.7390.55)
+Stacktrace:
+	GetHandleVerifier [0x0x7efea3+66515]
+	GetHandleVerifier [0x0x7efee4+66580]
+	(No symbol) [0x0x5ddc48]
+	(No symbol) [0x0x5ce1bc]
+	(No symbol) [0x0x5cdeef]
+	(No symbol) [0x0x5cbe60]
+	(No symbol) [0x0x5cc7fb]
+	(No symbol) [0x0x5e17ce]
+	(No symbol) [0x0x66d7f7]
+	(No symbol) [0x0x64b1cc]
+	(No symbol) [0x0x66cba7]
+	(No symbol) [0x0x64afc6]
+	(No symbol) [0x0x61c2ca]
+	(No symbol) [0x0x61d154]
+	GetHandleVerifier [0x0xa473d3+2521347]
+	GetHandleVerifier [0x0xa42353+2500739]
+	GetHandleVerifier [0x0x817cf4+229924]
+	GetHandleVerifier [0x0x808258+165768]
+	GetHandleVerifier [0x0x80ed0d+193085]
+	GetHandleVerifier [0x0x7f81b8+100072]
+	GetHandleVerifier [0x0x7f8350+100480]
+	GetHandleVerifier [0x0x7e260a+11066]
+	BaseThreadInitThunk [0x0x76d85d49+25]
+	RtlInitializeExceptionChain [0x0x77c5d6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x77c5d661+561]
+"
+http://www.easybanktheface.vercel.app/,phishing,data/screenshots/phishing/c8ec7ea16155d9ddf3215376c7033c22.png,success,
+https://dfghgfgh.godaddysites.com/,phishing,data/screenshots/phishing/3aedb35b2bdd0e58dd82bdd17b2d3d87.png,success,
+http://www.sso-uphold-cdn-auth.weebly.com/,phishing,data/screenshots/phishing/024f4dc6b4d00d2e857a40cdd51e2200.png,success,
+https://zkok.12hp.at/readme.html,phishing,data/screenshots/phishing/a1592f6bd1bcc1488d399788f6c44544.png,success,
+http://facebook-psm.blogspot.com/,phishing,data/screenshots/phishing/4b13b3d344a54e8105a8dc7c37c81cb3.png,success,
+http://facebook-psm.blogspot.sn/,phishing,data/screenshots/phishing/ceb694139dbcf94ecd08ffcbaefd6a4d.png,success,
+http://bafybeicedalcolwlvq7fjhtcvzj3vivz4pdfd7b3cgr4gm55mafkj7geua.ipfs.dweb.link/,phishing,data/screenshots/phishing/576dde9ea9687bb529a1df7dc7b1d500.png,success,
+https://kucoinfrolog.godaddysites.com/,phishing,data/screenshots/phishing/7e368309f5d7f6b9894465ba4255e7a5.png,success,
+http://sam.carreli.eu.org/,phishing,data/screenshots/phishing/5bf817afcd447bd6ade87fbfb3a08c4b.png,success,
+https://whats-zls.vip/,phishing,,failed,"Message: unknown error: net::ERR_NAME_NOT_RESOLVED
+  (Session info: chrome=141.0.7390.55)
+Stacktrace:
+	GetHandleVerifier [0x0x7efea3+66515]
+	GetHandleVerifier [0x0x7efee4+66580]
+	(No symbol) [0x0x5ddc48]
+	(No symbol) [0x0x5db147]
+	(No symbol) [0x0x5ce422]
+	(No symbol) [0x0x5cfe1e]
+	(No symbol) [0x0x5ce930]
+	(No symbol) [0x0x5ce1e4]
+	(No symbol) [0x0x5cdeef]
+	(No symbol) [0x0x5cbe60]
+	(No symbol) [0x0x5cc7fb]
+	(No symbol) [0x0x5e17ce]
+	(No symbol) [0x0x66d7f7]
+	(No symbol) [0x0x64b1cc]
+	(No symbol) [0x0x66cba7]
+	(No symbol) [0x0x64afc6]
+	(No symbol) [0x0x61c2ca]
+	(No symbol) [0x0x61d154]
+	GetHandleVerifier [0x0xa473d3+2521347]
+	GetHandleVerifier [0x0xa42353+2500739]
+	GetHandleVerifier [0x0x817cf4+229924]
+	GetHandleVerifier [0x0x808258+165768]
+	GetHandleVerifier [0x0x80ed0d+193085]
+	GetHandleVerifier [0x0x7f81b8+100072]
+	GetHandleVerifier [0x0x7f8350+100480]
+	GetHandleVerifier [0x0x7e260a+11066]
+	BaseThreadInitThunk [0x0x76d85d49+25]
+	RtlInitializeExceptionChain [0x0x77c5d6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x77c5d661+561]
+"
+http://facebookproxyip.com/,phishing,data/screenshots/phishing/32bfd40bbaf3f829b1e5d6dd5e1ebe0e.png,success,
+https://currently2020.weebly.com/,phishing,data/screenshots/phishing/1114aef9d8008f43d524f23bec050b30.png,success,
+http://homeless.paypal-merchant.ru/,phishing,data/screenshots/phishing/0daa5561a5e5bbbbb94645b22378dabd.png,success,
+http://web-git-pcsx-lumia.pancake.run/,phishing,data/screenshots/phishing/80a033782336337d1be611c7f6f0f135.png,success,
+http://8928666.com/,phishing,data/screenshots/phishing/d8b5d06c62f7b6e3dc026e2bcb1dec40.png,success,
+https://whats-zld.vip/,phishing,,failed,"Message: unknown error: net::ERR_NAME_NOT_RESOLVED
+  (Session info: chrome=141.0.7390.55)
+Stacktrace:
+	GetHandleVerifier [0x0x7efea3+66515]
+	GetHandleVerifier [0x0x7efee4+66580]
+	(No symbol) [0x0x5ddc48]
+	(No symbol) [0x0x5db147]
+	(No symbol) [0x0x5ce422]
+	(No symbol) [0x0x5cfe1e]
+	(No symbol) [0x0x5ce930]
+	(No symbol) [0x0x5ce1e4]
+	(No symbol) [0x0x5cdeef]
+	(No symbol) [0x0x5cbe60]
+	(No symbol) [0x0x5cc7fb]
+	(No symbol) [0x0x5e17ce]
+	(No symbol) [0x0x66d7f7]
+	(No symbol) [0x0x64b1cc]
+	(No symbol) [0x0x66cba7]
+	(No symbol) [0x0x64afc6]
+	(No symbol) [0x0x61c2ca]
+	(No symbol) [0x0x61d154]
+	GetHandleVerifier [0x0xa473d3+2521347]
+	GetHandleVerifier [0x0xa42353+2500739]
+	GetHandleVerifier [0x0x817cf4+229924]
+	GetHandleVerifier [0x0x808258+165768]
+	GetHandleVerifier [0x0x80ed0d+193085]
+	GetHandleVerifier [0x0x7f81b8+100072]
+	GetHandleVerifier [0x0x7f8350+100480]
+	GetHandleVerifier [0x0x7e260a+11066]
+	BaseThreadInitThunk [0x0x76d85d49+25]
+	RtlInitializeExceptionChain [0x0x77c5d6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x77c5d661+561]
+"
+https://www.facebook.com,legitimate,data/screenshots/legitimate/a24a5be7a6076556c8c2f16e5065bd40.png,success,
+https://www.facebook.com/login,legitimate,data/screenshots/legitimate/1ef87acf75b531ed71d7ace05227eb4c.png,success,
+https://www.microsoft.com,legitimate,data/screenshots/legitimate/d696f975bb3df45472669f8d56aef437.png,success,
+https://www.microsoft.com/login,legitimate,data/screenshots/legitimate/70bbbe865e4df07300a29b37eaf01f84.png,success,
+https://www.apple.com,legitimate,data/screenshots/legitimate/82cc5b2a23492c33d2115e3a27bfcbec.png,success,
+https://www.apple.com/login,legitimate,data/screenshots/legitimate/feecbb02f93329963c37e473a48a050d.png,success,
+https://www.netflix.com,legitimate,data/screenshots/legitimate/1deee184a49d3b009b5d64a2864b8dda.png,success,
+https://www.netflix.com/login,legitimate,data/screenshots/legitimate/4200be1e339dfc3de95ec2c64514e5b3.png,success,
+https://www.instagram.com,legitimate,data/screenshots/legitimate/81baa2bda524b19dddf2507580b95e0b.png,success,
+https://www.instagram.com/login,legitimate,data/screenshots/legitimate/46e444fd3ad97b22748686ea2da9ba38.png,success,
+https://www.linkedin.com,legitimate,data/screenshots/legitimate/06cda0335c4acf2cd6035a1c46478678.png,success,
+https://www.linkedin.com/login,legitimate,data/screenshots/legitimate/162749fd55ea375b8dc6946609a579ee.png,success,
+https://www.twitter.com,legitimate,data/screenshots/legitimate/196287304fd73ddd3ebae44cfad2d6fb.png,success,
+https://www.twitter.com/login,legitimate,data/screenshots/legitimate/df2edb6db92e2da81660f79c31f6bab8.png,success,
+https://www.chase.com,legitimate,data/screenshots/legitimate/173bd3de81e6d7030370d7964c819a25.png,success,
+https://www.chase.com/login,legitimate,data/screenshots/legitimate/7469517bd5b8b675d827f7d5132de721.png,success,
+https://www.bankofamerica.com,legitimate,data/screenshots/legitimate/23365aef81a2049e0b15230714e37d23.png,success,
+https://www.bankofamerica.com/login,legitimate,data/screenshots/legitimate/a37a319f05990a4913021e4fb60e063a.png,success,
+https://www.wellsfargo.com,legitimate,data/screenshots/legitimate/fabcfbe0b415c5f03d39effedfcb8a3e.png,success,
+https://www.wellsfargo.com/login,legitimate,data/screenshots/legitimate/874ff3135b24ccabd65947f3ce3493bc.png,success,
+https://nekopoi-beta.infowebkuu.xyz/verify.php,phishing,,failed,"Message: unknown error: net::ERR_NAME_NOT_RESOLVED
+  (Session info: chrome=141.0.7390.55)
+Stacktrace:
+	GetHandleVerifier [0x0x4afea3+66515]
+	GetHandleVerifier [0x0x4afee4+66580]
+	(No symbol) [0x0x29dc48]
+	(No symbol) [0x0x29b147]
+	(No symbol) [0x0x28e422]
+	(No symbol) [0x0x28fe1e]
+	(No symbol) [0x0x28e930]
+	(No symbol) [0x0x28e1e4]
+	(No symbol) [0x0x28deef]
+	(No symbol) [0x0x28be60]
+	(No symbol) [0x0x28c7fb]
+	(No symbol) [0x0x2a17ce]
+	(No symbol) [0x0x32d7f7]
+	(No symbol) [0x0x30b1cc]
+	(No symbol) [0x0x32cba7]
+	(No symbol) [0x0x30afc6]
+	(No symbol) [0x0x2dc2ca]
+	(No symbol) [0x0x2dd154]
+	GetHandleVerifier [0x0x7073d3+2521347]
+	GetHandleVerifier [0x0x702353+2500739]
+	GetHandleVerifier [0x0x4d7cf4+229924]
+	GetHandleVerifier [0x0x4c8258+165768]
+	GetHandleVerifier [0x0x4ced0d+193085]
+	GetHandleVerifier [0x0x4b81b8+100072]
+	GetHandleVerifier [0x0x4b8350+100480]
+	GetHandleVerifier [0x0x4a260a+11066]
+	BaseThreadInitThunk [0x0x76d85d49+25]
+	RtlInitializeExceptionChain [0x0x77c5d6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x77c5d661+561]
+"
+https://nekopoi-beta.infowebkuu.xyz/verify.php,phishing,,failed,"Message: unknown error: net::ERR_NAME_NOT_RESOLVED
+  (Session info: chrome=141.0.7390.55)
+Stacktrace:
+	GetHandleVerifier [0x0x4afea3+66515]
+	GetHandleVerifier [0x0x4afee4+66580]
+	(No symbol) [0x0x29dc48]
+	(No symbol) [0x0x29b147]
+	(No symbol) [0x0x28e422]
+	(No symbol) [0x0x28fe1e]
+	(No symbol) [0x0x28e930]
+	(No symbol) [0x0x28e1e4]
+	(No symbol) [0x0x28deef]
+	(No symbol) [0x0x28be60]
+	(No symbol) [0x0x28c7fb]
+	(No symbol) [0x0x2a17ce]
+	(No symbol) [0x0x32d7f7]
+	(No symbol) [0x0x30b1cc]
+	(No symbol) [0x0x32cba7]
+	(No symbol) [0x0x30afc6]
+	(No symbol) [0x0x2dc2ca]
+	(No symbol) [0x0x2dd154]
+	GetHandleVerifier [0x0x7073d3+2521347]
+	GetHandleVerifier [0x0x702353+2500739]
+	GetHandleVerifier [0x0x4d7cf4+229924]
+	GetHandleVerifier [0x0x4c8258+165768]
+	GetHandleVerifier [0x0x4ced0d+193085]
+	GetHandleVerifier [0x0x4b81b8+100072]
+	GetHandleVerifier [0x0x4b8350+100480]
+	GetHandleVerifier [0x0x4a260a+11066]
+	BaseThreadInitThunk [0x0x76d85d49+25]
+	RtlInitializeExceptionChain [0x0x77c5d6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x77c5d661+561]
+"
+https://son-basvurular2026.myvnc.com/,phishing,,failed,"Message: timeout: Timed out receiving message from renderer: 30.000
+  (Session info: chrome=141.0.7390.55)
+Stacktrace:
+	GetHandleVerifier [0x0x4afea3+66515]
+	GetHandleVerifier [0x0x4afee4+66580]
+	(No symbol) [0x0x29dc48]
+	(No symbol) [0x0x28e1bc]
+	(No symbol) [0x0x28deef]
+	(No symbol) [0x0x28be60]
+	(No symbol) [0x0x28c7fb]
+	(No symbol) [0x0x2a17ce]
+	(No symbol) [0x0x32d7f7]
+	(No symbol) [0x0x30b1cc]
+	(No symbol) [0x0x32cba7]
+	(No symbol) [0x0x30afc6]
+	(No symbol) [0x0x2dc2ca]
+	(No symbol) [0x0x2dd154]
+	GetHandleVerifier [0x0x7073d3+2521347]
+	GetHandleVerifier [0x0x702353+2500739]
+	GetHandleVerifier [0x0x4d7cf4+229924]
+	GetHandleVerifier [0x0x4c8258+165768]
+	GetHandleVerifier [0x0x4ced0d+193085]
+	GetHandleVerifier [0x0x4b81b8+100072]
+	GetHandleVerifier [0x0x4b8350+100480]
+	GetHandleVerifier [0x0x4a260a+11066]
+	BaseThreadInitThunk [0x0x76d85d49+25]
+	RtlInitializeExceptionChain [0x0x77c5d6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x77c5d661+561]
+"
+https://whats-zls.vip/,phishing,,failed,"Message: unknown error: net::ERR_NAME_NOT_RESOLVED
+  (Session info: chrome=141.0.7390.55)
+Stacktrace:
+	GetHandleVerifier [0x0x4afea3+66515]
+	GetHandleVerifier [0x0x4afee4+66580]
+	(No symbol) [0x0x29dc48]
+	(No symbol) [0x0x29b147]
+	(No symbol) [0x0x28e422]
+	(No symbol) [0x0x28fe1e]
+	(No symbol) [0x0x28e930]
+	(No symbol) [0x0x28e1e4]
+	(No symbol) [0x0x28deef]
+	(No symbol) [0x0x28be60]
+	(No symbol) [0x0x28c7fb]
+	(No symbol) [0x0x2a17ce]
+	(No symbol) [0x0x32d7f7]
+	(No symbol) [0x0x30b1cc]
+	(No symbol) [0x0x32cba7]
+	(No symbol) [0x0x30afc6]
+	(No symbol) [0x0x2dc2ca]
+	(No symbol) [0x0x2dd154]
+	GetHandleVerifier [0x0x7073d3+2521347]
+	GetHandleVerifier [0x0x702353+2500739]
+	GetHandleVerifier [0x0x4d7cf4+229924]
+	GetHandleVerifier [0x0x4c8258+165768]
+	GetHandleVerifier [0x0x4ced0d+193085]
+	GetHandleVerifier [0x0x4b81b8+100072]
+	GetHandleVerifier [0x0x4b8350+100480]
+	GetHandleVerifier [0x0x4a260a+11066]
+	BaseThreadInitThunk [0x0x76d85d49+25]
+	RtlInitializeExceptionChain [0x0x77c5d6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x77c5d661+561]
+"
+https://whats-zld.vip/,phishing,,failed,"Message: unknown error: net::ERR_NAME_NOT_RESOLVED
+  (Session info: chrome=141.0.7390.55)
+Stacktrace:
+	GetHandleVerifier [0x0x4afea3+66515]
+	GetHandleVerifier [0x0x4afee4+66580]
+	(No symbol) [0x0x29dc48]
+	(No symbol) [0x0x29b147]
+	(No symbol) [0x0x28e422]
+	(No symbol) [0x0x28fe1e]
+	(No symbol) [0x0x28e930]
+	(No symbol) [0x0x28e1e4]
+	(No symbol) [0x0x28deef]
+	(No symbol) [0x0x28be60]
+	(No symbol) [0x0x28c7fb]
+	(No symbol) [0x0x2a17ce]
+	(No symbol) [0x0x32d7f7]
+	(No symbol) [0x0x30b1cc]
+	(No symbol) [0x0x32cba7]
+	(No symbol) [0x0x30afc6]
+	(No symbol) [0x0x2dc2ca]
+	(No symbol) [0x0x2dd154]
+	GetHandleVerifier [0x0x7073d3+2521347]
+	GetHandleVerifier [0x0x702353+2500739]
+	GetHandleVerifier [0x0x4d7cf4+229924]
+	GetHandleVerifier [0x0x4c8258+165768]
+	GetHandleVerifier [0x0x4ced0d+193085]
+	GetHandleVerifier [0x0x4b81b8+100072]
+	GetHandleVerifier [0x0x4b8350+100480]
+	GetHandleVerifier [0x0x4a260a+11066]
+	BaseThreadInitThunk [0x0x76d85d49+25]
+	RtlInitializeExceptionChain [0x0x77c5d6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x77c5d661+561]
+"
+http://www.sap1470bjx.cc/,phishing,,failed,"Message: unknown error: net::ERR_NAME_NOT_RESOLVED
+  (Session info: chrome=141.0.7390.55)
+Stacktrace:
+	GetHandleVerifier [0x0x4afea3+66515]
+	GetHandleVerifier [0x0x4afee4+66580]
+	(No symbol) [0x0x29dc48]
+	(No symbol) [0x0x29b147]
+	(No symbol) [0x0x28e422]
+	(No symbol) [0x0x28fe1e]
+	(No symbol) [0x0x28e930]
+	(No symbol) [0x0x28e1e4]
+	(No symbol) [0x0x28deef]
+	(No symbol) [0x0x28be60]
+	(No symbol) [0x0x28c7fb]
+	(No symbol) [0x0x2a17ce]
+	(No symbol) [0x0x32d7f7]
+	(No symbol) [0x0x30b1cc]
+	(No symbol) [0x0x32cba7]
+	(No symbol) [0x0x30afc6]
+	(No symbol) [0x0x2dc2ca]
+	(No symbol) [0x0x2dd154]
+	GetHandleVerifier [0x0x7073d3+2521347]
+	GetHandleVerifier [0x0x702353+2500739]
+	GetHandleVerifier [0x0x4d7cf4+229924]
+	GetHandleVerifier [0x0x4c8258+165768]
+	GetHandleVerifier [0x0x4ced0d+193085]
+	GetHandleVerifier [0x0x4b81b8+100072]
+	GetHandleVerifier [0x0x4b8350+100480]
+	GetHandleVerifier [0x0x4a260a+11066]
+	BaseThreadInitThunk [0x0x76d85d49+25]
+	RtlInitializeExceptionChain [0x0x77c5d6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x77c5d661+561]
+"
+http://kucccoin-logi.godaddysites.com/,phishing,data/screenshots/phishing/41b4b28210368ed81632eecd257ed4f6.png,success,
+https://ipfs.io/ipfs/bafybeibzw6fq7omdxeljl55x7etqerjbg2mktqqfuo3rfeo5byjra2koea,phishing,data/screenshots/phishing/6c49e58af42b30d44758e98baf482424.png,success,
+https://cf-1.mkuhz4h.eu.org/,phishing,,failed,"Message: timeout: Timed out receiving message from renderer: 26.116
+  (Session info: chrome=141.0.7390.55)
+Stacktrace:
+	GetHandleVerifier [0x0x4afea3+66515]
+	GetHandleVerifier [0x0x4afee4+66580]
+	(No symbol) [0x0x29dc48]
+	(No symbol) [0x0x28e1bc]
+	(No symbol) [0x0x28deef]
+	(No symbol) [0x0x28be60]
+	(No symbol) [0x0x28c937]
+	(No symbol) [0x0x29963e]
+	(No symbol) [0x0x2ab195]
+	(No symbol) [0x0x2b0d26]
+	(No symbol) [0x0x28cfb6]
+	(No symbol) [0x0x2aaee2]
+	(No symbol) [0x0x32cedf]
+	(No symbol) [0x0x30afc6]
+	(No symbol) [0x0x2dc2ca]
+	(No symbol) [0x0x2dd154]
+	GetHandleVerifier [0x0x7073d3+2521347]
+	GetHandleVerifier [0x0x702353+2500739]
+	GetHandleVerifier [0x0x4d7cf4+229924]
+	GetHandleVerifier [0x0x4c8258+165768]
+	GetHandleVerifier [0x0x4ced0d+193085]
+	GetHandleVerifier [0x0x4b81b8+100072]
+	GetHandleVerifier [0x0x4b8350+100480]
+	GetHandleVerifier [0x0x4a260a+11066]
+	BaseThreadInitThunk [0x0x76d85d49+25]
+	RtlInitializeExceptionChain [0x0x77c5d6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x77c5d661+561]
+"
+https://assos.ntzhde.it.eu.org/,phishing,data/screenshots/phishing/15033536845e7c0de406baa1288c0508.png,success,
+http://ww38.usps.work/,phishing,data/screenshots/phishing/24e8f8b57518a036c77ea76e8d5302b1.png,success,
+http://sap1211yid.cc/,phishing,,failed,"Message: unknown error: net::ERR_NAME_NOT_RESOLVED
+  (Session info: chrome=141.0.7390.55)
+Stacktrace:
+	GetHandleVerifier [0x0x4afea3+66515]
+	GetHandleVerifier [0x0x4afee4+66580]
+	(No symbol) [0x0x29dc48]
+	(No symbol) [0x0x29b147]
+	(No symbol) [0x0x28e422]
+	(No symbol) [0x0x28fe1e]
+	(No symbol) [0x0x28e930]
+	(No symbol) [0x0x28e1e4]
+	(No symbol) [0x0x28deef]
+	(No symbol) [0x0x28be60]
+	(No symbol) [0x0x28c7fb]
+	(No symbol) [0x0x2a17ce]
+	(No symbol) [0x0x32d7f7]
+	(No symbol) [0x0x30b1cc]
+	(No symbol) [0x0x32cba7]
+	(No symbol) [0x0x30afc6]
+	(No symbol) [0x0x2dc2ca]
+	(No symbol) [0x0x2dd154]
+	GetHandleVerifier [0x0x7073d3+2521347]
+	GetHandleVerifier [0x0x702353+2500739]
+	GetHandleVerifier [0x0x4d7cf4+229924]
+	GetHandleVerifier [0x0x4c8258+165768]
+	GetHandleVerifier [0x0x4ced0d+193085]
+	GetHandleVerifier [0x0x4b81b8+100072]
+	GetHandleVerifier [0x0x4b8350+100480]
+	GetHandleVerifier [0x0x4a260a+11066]
+	BaseThreadInitThunk [0x0x76d85d49+25]
+	RtlInitializeExceptionChain [0x0x77c5d6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x77c5d661+561]
+"
+https://qib.shardocs.com/800-441-7762/voicemail/listen.php?c=cGFyYWcudGlrZWthckBxaWIuY29tLnFh&organisation=qib&=cGFyYWcudGlrZWthckBxaWIuY29tLnFh,phishing,,failed,"Message: unknown error: net::ERR_NAME_NOT_RESOLVED
+  (Session info: chrome=141.0.7390.55)
+Stacktrace:
+	GetHandleVerifier [0x0x4afea3+66515]
+	GetHandleVerifier [0x0x4afee4+66580]
+	(No symbol) [0x0x29dc48]
+	(No symbol) [0x0x29b147]
+	(No symbol) [0x0x28e422]
+	(No symbol) [0x0x28fe1e]
+	(No symbol) [0x0x28e930]
+	(No symbol) [0x0x28e1e4]
+	(No symbol) [0x0x28deef]
+	(No symbol) [0x0x28be60]
+	(No symbol) [0x0x28c7fb]
+	(No symbol) [0x0x2a17ce]
+	(No symbol) [0x0x32d7f7]
+	(No symbol) [0x0x30b1cc]
+	(No symbol) [0x0x32cba7]
+	(No symbol) [0x0x30afc6]
+	(No symbol) [0x0x2dc2ca]
+	(No symbol) [0x0x2dd154]
+	GetHandleVerifier [0x0x7073d3+2521347]
+	GetHandleVerifier [0x0x702353+2500739]
+	GetHandleVerifier [0x0x4d7cf4+229924]
+	GetHandleVerifier [0x0x4c8258+165768]
+	GetHandleVerifier [0x0x4ced0d+193085]
+	GetHandleVerifier [0x0x4b81b8+100072]
+	GetHandleVerifier [0x0x4b8350+100480]
+	GetHandleVerifier [0x0x4a260a+11066]
+	BaseThreadInitThunk [0x0x76d85d49+25]
+	RtlInitializeExceptionChain [0x0x77c5d6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x77c5d661+561]
+"
+http://neaver.netlify.app/,phishing,data/screenshots/phishing/b94f04798fc79ebadfa715b193c14c22.png,success,
+http://uupholed-logiinus.godaddysites.com/,phishing,data/screenshots/phishing/092f5eaca6e35096aac36be1f36cfc0d.png,success,
+http://web-git-pcsx-tokka.pancake.run/,phishing,data/screenshots/phishing/f835cbad0aca06090ac9e66b8b81bc1f.png,success,
+http://pub-02bf8285f39046de92c19fd7d7c6de0b.r2.dev/index.html,phishing,data/screenshots/phishing/54dd21d5a66b13a947610efd58cdb86c.png,success,
+http://emerging-diving-adaptor-supposed.trycloudflare.com/login.html,phishing,,failed,"Message: unknown error: net::ERR_NAME_NOT_RESOLVED
+  (Session info: chrome=141.0.7390.55)
+Stacktrace:
+	GetHandleVerifier [0x0x4afea3+66515]
+	GetHandleVerifier [0x0x4afee4+66580]
+	(No symbol) [0x0x29dc48]
+	(No symbol) [0x0x29b147]
+	(No symbol) [0x0x28e422]
+	(No symbol) [0x0x28fe1e]
+	(No symbol) [0x0x28e930]
+	(No symbol) [0x0x28e1e4]
+	(No symbol) [0x0x28deef]
+	(No symbol) [0x0x28be60]
+	(No symbol) [0x0x28c7fb]
+	(No symbol) [0x0x2a17ce]
+	(No symbol) [0x0x32d7f7]
+	(No symbol) [0x0x30b1cc]
+	(No symbol) [0x0x32cba7]
+	(No symbol) [0x0x30afc6]
+	(No symbol) [0x0x2dc2ca]
+	(No symbol) [0x0x2dd154]
+	GetHandleVerifier [0x0x7073d3+2521347]
+	GetHandleVerifier [0x0x702353+2500739]
+	GetHandleVerifier [0x0x4d7cf4+229924]
+	GetHandleVerifier [0x0x4c8258+165768]
+	GetHandleVerifier [0x0x4ced0d+193085]
+	GetHandleVerifier [0x0x4b81b8+100072]
+	GetHandleVerifier [0x0x4b8350+100480]
+	GetHandleVerifier [0x0x4a260a+11066]
+	BaseThreadInitThunk [0x0x76d85d49+25]
+	RtlInitializeExceptionChain [0x0x77c5d6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x77c5d661+561]
+"
+https://backbone-part.pages.dev/population-guard/,phishing,data/screenshots/phishing/7146ec5c51475ed74a93af386fda7cff.png,success,
+https://rebrand.ly/e643e3,phishing,data/screenshots/phishing/8e389b1528e4fd0738d55b4cb0ffb56a.png,success,
+http://tap33083kd.cc/,phishing,,failed,"Message: unknown error: net::ERR_NAME_NOT_RESOLVED
+  (Session info: chrome=141.0.7390.55)
+Stacktrace:
+	GetHandleVerifier [0x0x4afea3+66515]
+	GetHandleVerifier [0x0x4afee4+66580]
+	(No symbol) [0x0x29dc48]
+	(No symbol) [0x0x29b147]
+	(No symbol) [0x0x28e422]
+	(No symbol) [0x0x28fe1e]
+	(No symbol) [0x0x28e930]
+	(No symbol) [0x0x28e1e4]
+	(No symbol) [0x0x28deef]
+	(No symbol) [0x0x28be60]
+	(No symbol) [0x0x28c7fb]
+	(No symbol) [0x0x2a17ce]
+	(No symbol) [0x0x32d7f7]
+	(No symbol) [0x0x30b1cc]
+	(No symbol) [0x0x32cba7]
+	(No symbol) [0x0x30afc6]
+	(No symbol) [0x0x2dc2ca]
+	(No symbol) [0x0x2dd154]
+	GetHandleVerifier [0x0x7073d3+2521347]
+	GetHandleVerifier [0x0x702353+2500739]
+	GetHandleVerifier [0x0x4d7cf4+229924]
+	GetHandleVerifier [0x0x4c8258+165768]
+	GetHandleVerifier [0x0x4ced0d+193085]
+	GetHandleVerifier [0x0x4b81b8+100072]
+	GetHandleVerifier [0x0x4b8350+100480]
+	GetHandleVerifier [0x0x4a260a+11066]
+	BaseThreadInitThunk [0x0x76d85d49+25]
+	RtlInitializeExceptionChain [0x0x77c5d6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x77c5d661+561]
+"
+https://www.ebay.com,legitimate,data/screenshots/legitimate/28a155e8407f663b9e9a9a95d4a52be3.png,success,
+https://www.ebay.com/login,legitimate,data/screenshots/legitimate/12d446e74bbfc91c22d74c1825ce4fbe.png,success,
+https://www.walmart.com,legitimate,,failed,"Message: timeout: Timed out receiving message from renderer: 29.619
+  (Session info: chrome=141.0.7390.55)
+Stacktrace:
+	GetHandleVerifier [0x0x4afea3+66515]
+	GetHandleVerifier [0x0x4afee4+66580]
+	(No symbol) [0x0x29dc48]
+	(No symbol) [0x0x28e1bc]
+	(No symbol) [0x0x28deef]
+	(No symbol) [0x0x28be60]
+	(No symbol) [0x0x28c937]
+	(No symbol) [0x0x29963e]
+	(No symbol) [0x0x2ab195]
+	(No symbol) [0x0x2b0d26]
+	(No symbol) [0x0x28cfb6]
+	(No symbol) [0x0x2aaee2]
+	(No symbol) [0x0x32cedf]
+	(No symbol) [0x0x30afc6]
+	(No symbol) [0x0x2dc2ca]
+	(No symbol) [0x0x2dd154]
+	GetHandleVerifier [0x0x7073d3+2521347]
+	GetHandleVerifier [0x0x702353+2500739]
+	GetHandleVerifier [0x0x4d7cf4+229924]
+	GetHandleVerifier [0x0x4c8258+165768]
+	GetHandleVerifier [0x0x4ced0d+193085]
+	GetHandleVerifier [0x0x4b81b8+100072]
+	GetHandleVerifier [0x0x4b8350+100480]
+	GetHandleVerifier [0x0x4a260a+11066]
+	BaseThreadInitThunk [0x0x76d85d49+25]
+	RtlInitializeExceptionChain [0x0x77c5d6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x77c5d661+561]
+"
+https://www.walmart.com/login,legitimate,data/screenshots/legitimate/1085a2f6b8c7d696e019b60e52d48a7e.png,success,

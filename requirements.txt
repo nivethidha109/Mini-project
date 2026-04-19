@@ -1,0 +1,14 @@
+torch
+torchvision
+opencv-python
+Pillow
+selenium
+webdriver-manager
+pandas
+numpy
+scikit-learn
+tqdm
+requests
+beautifulsoup4
+pytesseract
+matplotlib
